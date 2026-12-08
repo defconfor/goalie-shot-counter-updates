@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "appId": "com.jaydel.goalieshotcounter",
   "testFlight": {
-    "version": "1.0.3",
-    "buildNumber": 4,
-    "expiresAtUtc": "2027-02-15T06:01:37Z"
+    "version": "1.0.5",
+    "buildNumber": 6,
+    "expiresAtUtc": "2027-03-05T23:41:39Z"
   }
 }
